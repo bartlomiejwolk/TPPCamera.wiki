@@ -9,6 +9,6 @@ All component options are described with tooltips.
 ![TPPCamSetter](https://github.com/bartlomiejwolk/tppcamera/blob/master/Resources/Wiki/Images/TPPCamSetter_component.png)
 
 Use it to change *TPPCam* component settings in runtime.   
-See also [API Reference](API Reference).
+See [Examples](Examples) page.
 
 All component options are described with tooltips.
