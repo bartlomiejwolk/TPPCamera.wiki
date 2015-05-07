@@ -1,5 +1,3 @@
-# API Reference
-
 ## Properties
 
 * CameraOcclusionLayerMask : *LayerMask* (enum)
