@@ -1,5 +1,7 @@
 ## TPPCam
 
+![TPPCam](https://raw.githubusercontent.com/bartlomiejwolk/tppcamera/master/Resources/cover_screenshot.png)
+
 All component options are described with tooltips.
 
 ## TPPCamSetter
