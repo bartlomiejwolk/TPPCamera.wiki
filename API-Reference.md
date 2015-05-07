@@ -1,4 +1,6 @@
-## Properties
+## TPPCam
+
+### Properties
 
 * CameraOcclusionLayerMask : *LayerMask* (enum)
 * CameraOffset : *Vector3*
@@ -11,3 +13,15 @@
 * Mode : *Mode* (enum)
 * OffsetWhenNotVisible : *Vector3*
 * TargetTransform : *Transform*
+
+## TPPCamSetter
+
+### Properties
+
+* CameraCo : *TPPCam*
+* Properties : *Properties* (enum)
+* TPPCamProperties : *TPPCamProperties*
+
+### Methods
+
+* UpdateTPPCam() : *void*
