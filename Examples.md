@@ -4,7 +4,7 @@ Put *TPPCam* component onto the main camera game object. Add reference to the pl
 
 ![TPPCam component](https://github.com/bartlomiejwolk/tppcamera/blob/master/Resources/cover_screenshot.png)
 
-Create another game object, attach box collider and two *Trigger* components. In the *Action()* box you'll reference two *TPPCamSetter* components (see below).
+Create another game object, attach box collider and two [Trigger](https://github.com/bartlomiejwolk/actiontrigger) components. In the *Action()* box you'll reference two *TPPCamSetter* components (see below).
 
 ![Triggers](https://github.com/bartlomiejwolk/tppcamera/blob/master/Resources/Wiki/Images/eg_triggers.png)
 
